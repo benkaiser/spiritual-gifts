@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spiritual Gifts Survey</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1>Spiritual Gifts Survey</h1>
+  <nav>
+    <button id="nav-home" class="nav-btn active">Home</button>
+    <button id="nav-about" class="nav-btn">About</button>
+  </nav>
+</header>
+
+<main id="app"></main>
+
+<template id="tpl-home">
+  <section class="card">
+    <h2>Welcome</h2>
+    <p>This is a digitized version of a paper Spiritual Gifts Survey (80 statements). It runs entirely in your browser; nothing is sent anywhere. Multiple people can take the survey on this device, and partial progress is saved automatically.</p>
+    <div class="actions">
+      <button id="start-new" class="primary">Start New Survey</button>
+    </div>
+    <h3>Saved &amp; In-Progress Surveys</h3>
+    <div id="saved-list"></div>
+  </section>
+</template>
+
+<template id="tpl-about">
+  <section class="card prose">
+    <h2>About this survey</h2>
+    <p>This is not a test, so there are no wrong answers. The Spiritual Gifts Survey consists of 80 statements. Some items reflect concrete actions, other items are descriptive traits, and still others are statements of belief.</p>
+    <ul>
+      <li>Select the one response you feel best characterizes yourself.</li>
+      <li>Do not spend too much time on any one item — your immediate response is usually best.</li>
+      <li>Please give an answer for each item. Do not skip any items.</li>
+      <li>Do not ask others how they are answering or how they think you should answer.</li>
+      <li>Work at your own pace.</li>
+    </ul>
+    <h3>Your response choices are:</h3>
+    <ol class="scale">
+      <li><strong>5</strong> — Highly characteristic of me / definitely true for me</li>
+      <li><strong>4</strong> — Most of the time this would describe me / be true for me</li>
+      <li><strong>3</strong> — Frequently characteristic of me / true for me — about 50% of the time</li>
+      <li><strong>2</strong> — Occasionally characteristic of me / true for me — about 25% of the time</li>
+      <li><strong>1</strong> — Not at all characteristic of me / definitely untrue for me</li>
+    </ol>
+    <h3>After the survey</h3>
+    <p>Your responses are scored across 16 spiritual gifts. Each gift has 5 corresponding statements; your score for that gift is the sum of those answers (range 5–25). Gifts with the longest bars on your profile are the ones in which you appear to be strongest. Gifts with the shortest bars are the ones in which you appear not to be strong.</p>
+    <p>Reflection prompts after completion:</p>
+    <ul>
+      <li>The gifts I have begun to discover in my life are…</li>
+      <li>After prayer and worship, I am beginning to sense that God wants me to use my spiritual gifts to serve Christ's body by…</li>
+      <li>I am not sure yet how God wants me to use my gifts to serve others. But I am committed to prayer and worship, seeking wisdom and opportunities to use the gifts I have received from God.</li>
+    </ul>
+    <p class="muted">Ask God to help you know how He has gifted you for service and how you can begin to use this gift in ministry to others.</p>
+  </section>
+</template>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
