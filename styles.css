@@ -45,6 +45,8 @@ nav { display: flex; gap: 0.5rem; }
   font-size: 0.9rem;
 }
 .nav-btn.active, .nav-btn:hover { background: rgba(255,255,255,0.3); }
+a.nav-btn { text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; }
+a.nav-btn svg { display: block; }
 
 main {
   max-width: 760px;
